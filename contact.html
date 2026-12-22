@@ -96,21 +96,21 @@
                         feel free to get in touch using the form below.
                     </p>
 
-                    <form id="contact-form" class="contact-form" onsubmit="sendEmail(event)">
+                    <form id="contact-form" class="contact-form">
                         <div class="mb-3">
                         <label for="name" class="form-label">Name</label>
-                        <input type="text" class="form-control" id="name" required placeholder="Your name" >
+                        <input type="text" class="form-control" id="name" name="name" required placeholder="Your name" >
                         </div>
 
                         <div class="mb-3">
                         <label for="email" class="form-label">E-mail</label>
-                        <input type="email" class="form-control" id="email" required placeholder="Your email">
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="Your email">
                         <div id="error-msg" class="error d-none">Looks like your email needs a little love! Make sure it's typed right!</div>
                         </div>
 
                         <div class="mb-4">
                         <label for="message" class="form-label">Message</label>
-                        <textarea class="form-control" id="message" required rows="5" placeholder="Write your message here"></textarea>
+                        <textarea class="form-control" id="message" name="message"  required rows="5" placeholder="Write your message here"></textarea>
                         </div>
 
                         <button type="submit" class="btn btn-purple">Send your message</button>

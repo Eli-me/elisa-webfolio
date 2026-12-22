@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Chiudi nav su resize > 900px
   window.addEventListener("resize", () => {
-    if (window.innerWidth >= 900) {
+    if (nav && menuBtn && window.innerWidth >= 900) {
       nav.classList.remove("open");
       menuBtn.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
